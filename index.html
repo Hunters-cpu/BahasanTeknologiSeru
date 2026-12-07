@@ -1,0 +1,1471 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bahasan Teknologi Seru — Download, Request & Diskusi</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bahasan Teknologi Seru">
+<meta property="og:title" content="Bahasan Teknologi Seru: Download Aplikasi, Request Topik & Saluran">
+<meta property="og:description" content="Semua aplikasi yang dibahas di video, request topik, dan saluran WhatsApp ada di satu tempat.">
+<meta property="og:url" content="https://waa-o51w.web.id/">
+<meta property="og:image" content="https://waa-o51w.web.id/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bahasan Teknologi Seru">
+<meta name="twitter:description" content="Download aplikasi yang dibahas, request topik, dan gabung saluran.">
+<meta name="twitter:image" content="https://waa-o51w.web.id/og-image.png">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="description" content="Pusat download aplikasi yang kami bahas, request topik, dan saluran komunitas Bahasan Teknologi Seru.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<script>try{var __t=localStorage.getItem("bts_theme");if(!__t)__t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=__t}catch(e){}</script>
+<style>
+  /* ============ VARIABEL WARNA EDITORIAL ============ */
+  :root{
+    --paper:#f7f3ec;
+    --paper-2:#efe9df;
+    --ink:#141210;
+    --ink-soft:#3a352e;
+    --muted:#6f675c;
+    --line:#e2dacc;
+    --card:#ffffff;
+    --panel-dark:#141210;
+    --accent:#ff4d1c;
+    --ok:#16a34a;
+    --danger:#dc2626;
+    --radius:22px;
+    --maxw:1120px;
+  }
+
+  :root[data-theme="dark"]{
+    --paper:#12100e;
+    --paper-2:#1d1a16;
+    --ink:#f4efe6;
+    --ink-soft:#d3cabb;
+    --muted:#a0978a;
+    --line:#2f2a23;
+    --card:#1a1713;
+    --panel-dark:#26211b;
+    color-scheme:dark;
+  }
+  :root[data-theme="dark"] .app-ico, :root[data-theme="dark"] .about-point-ico{color:#141210}
+  :root[data-theme="dark"] .about-point-ico{color:var(--accent);background:var(--paper-2)}
+  :root[data-theme="dark"] .btn-white{background:#f4efe6;color:#141210}
+  :root[data-theme="dark"] body::before{background:radial-gradient(700px 420px at 92% -8%, rgba(255,77,28,.14), transparent 65%)}
+  .theme-ico-moon{display:none}
+  :root[data-theme="dark"] .theme-ico-sun{display:none}
+  :root[data-theme="dark"] .theme-ico-moon{display:block}
+  .iconbtn{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .2s,transform .2s}
+  .iconbtn:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .ann{display:none;align-items:center;justify-content:center;gap:.8rem;background:var(--accent);color:#fff;padding:.55rem 1rem;font-size:.84rem;font-weight:600;text-align:center}
+  .ann a{color:#fff;text-decoration:underline;white-space:nowrap}
+  .ann button{background:none;border:none;color:#fff;cursor:pointer;display:grid;place-items:center;padding:.2rem;opacity:.85}
+  .app-actions{display:flex;gap:.4rem;margin-top:.6rem}
+  .app-actions .iconbtn{width:34px;height:34px}
+  .app-actions .grow{flex:1;border-radius:999px;width:auto;font:inherit;font-size:.78rem;font-weight:600}
+  .app-name, .app-ico{cursor:pointer}
+  .det-top{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+  .det-top .app-ico{width:72px;height:72px;border-radius:20px}
+  .det-share{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;align-items:center}
+  .det-share .btn{padding:.5rem .85rem;font-size:.78rem}
+  .det-body{font-size:.88rem;color:var(--ink-soft);white-space:pre-line;line-height:1.7;margin-top:.4rem}
+  .det-sub{font-size:.76rem;font-weight:700;color:var(--muted);margin-top:1.2rem}
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background:
+      radial-gradient(700px 420px at 92% -8%, rgba(255,77,28,.10), transparent 65%),
+      radial-gradient(600px 400px at 5% 5%, rgba(20,18,16,.05), transparent 60%);
+  }
+  a{color:inherit;text-decoration:none}
+  ::selection{background:rgba(255,77,28,.22)}
+
+  .wrap{width:min(var(--maxw),100% - 2.5rem);margin-inline:auto}
+  .serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400}
+
+  /* ============ NAVBAR ============ */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--paper) 86%, transparent);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:70px}
+  .brand{display:flex;align-items:center;gap:.7rem;font-weight:700;letter-spacing:-.02em;font-size:.98rem}
+  .brand-mark{
+    width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+    background:var(--ink);color:var(--paper);
+    display:grid;place-items:center;
+    font-family:'Instrument Serif',serif;font-style:italic;font-size:1.35rem;
+    padding-bottom:2px;
+  }
+  .brand em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--accent)}
+
+  .nav-links{display:flex;align-items:center;gap:1.15rem;font-size:.87rem;font-weight:600;color:var(--muted)}
+  .nav-links a:not(.btn):hover{color:var(--ink)}
+  @media(max-width:860px){ .nav-links a:not(.btn){display:none} }
+  @media(max-width:520px){ .nav-links .hide-xs{display:none} }
+  html,body{max-width:100%;overflow-x:hidden}
+  .brand > span:last-child{min-width:0;line-height:1.2}
+  @media(max-width:520px){
+    .nav-in{gap:.5rem;height:64px}
+    .nav-links{gap:.45rem}
+    .brand{gap:.5rem;font-size:.84rem}
+    .brand-mark{width:34px;height:34px}
+    #accountBtnText{max-width:96px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .nav-links .btn-sm{padding:.5rem .75rem}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem 1rem}
+    .hero-cta .btn{flex:1 1 auto;justify-content:center}
+  }
+  @media(max-width:380px){ .brand > span:last-child{display:none} }
+
+  /* ============ TOMBOL ============ */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    padding:.88rem 1.45rem;border-radius:999px;
+    font-family:inherit;font-size:.9rem;font-weight:600;
+    border:1px solid transparent;cursor:pointer;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease, border-color .2s ease;
+    white-space:nowrap;
+  }
+  .btn:active{transform:translateY(1px) scale(.99)}
+  .btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+  .btn-ink{background:var(--ink);color:var(--paper)}
+  .btn-ink:hover{transform:translateY(-2px);box-shadow:0 16px 30px -16px rgba(20,18,16,.6)}
+  .btn-accent{background:var(--accent);color:#fff}
+  .btn-accent:hover{transform:translateY(-2px);box-shadow:0 16px 30px -14px rgba(255,77,28,.65)}
+  .btn-line{border-color:var(--line);background:var(--card);color:var(--ink)}
+  .btn-line:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .btn-sm{padding:.58rem .98rem;font-size:.81rem}
+  .btn-block{width:100%}
+
+  /* ============ HERO ============ */
+  .hero{padding:4.5rem 0 3.5rem;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:3rem;align-items:center}
+  @media(max-width:900px){ .hero-grid{grid-template-columns:1fr;gap:2.5rem} }
+
+  .eyebrow{
+    font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem;
+  }
+  .eyebrow::before{content:"";width:22px;height:1.5px;background:var(--accent);display:inline-block}
+
+  h1{
+    font-size:clamp(2.4rem,5.2vw,4.3rem);
+    line-height:1.03;letter-spacing:-.045em;font-weight:700;
+  }
+  h1 em{
+    font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;
+    color:var(--accent);letter-spacing:-.02em;
+  }
+  .hero p{
+    margin-top:1.4rem;max-width:500px;
+    color:var(--muted);font-size:1.02rem;
+  }
+  .hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:2rem}
+
+  .stats{
+    display:flex;gap:2.2rem;flex-wrap:wrap;
+    margin-top:2.8rem;padding-top:1.6rem;border-top:1px dashed var(--line);
+  }
+  .stats b{display:block;font-size:1.5rem;font-weight:700;letter-spacing:-.03em;line-height:1.2}
+  .stats span{font-size:.78rem;color:var(--muted);font-weight:500}
+
+  /* Dekorasi kartu melayang di kanan hero */
+  .deck{position:relative;height:430px;isolation:isolate}
+  .deck::before{
+    content:"";position:absolute;z-index:-1;
+    width:340px;height:340px;border-radius:50%;top:30px;left:40px;
+    background:radial-gradient(circle, rgba(255,77,28,.30), transparent 66%);
+    filter:blur(24px);
+  }
+  .deck-card{
+    position:absolute;width:256px;background:var(--card);
+    border:1px solid var(--line);border-radius:18px;padding:1.1rem;
+    box-shadow:0 26px 50px -26px rgba(20,18,16,.35);
+    transition:transform .3s ease;
+  }
+  .deck-card:nth-child(1){top:6px;left:8px;transform:rotate(-6deg)}
+  .deck-card:nth-child(2){top:132px;left:96px;transform:rotate(3deg)}
+  .deck-card:nth-child(3){top:258px;left:6px;transform:rotate(-2deg)}
+  .deck-card:hover{transform:rotate(0deg) translateY(-4px);z-index:2}
+  .deck-card .app-desc{
+    margin-top:.7rem;font-size:.78rem;line-height:1.5;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  @media(max-width:900px){ .deck{display:none} }
+
+  /* ============ MARQUEE ============ */
+  .marquee{
+    border-block:1px solid var(--line);
+    background:rgba(255,255,255,.45);
+    padding:1rem 0;overflow:hidden;
+  }
+  .marquee-track{
+    display:flex;gap:2.6rem;width:max-content;
+    animation:slide 34s linear infinite;
+  }
+  .marquee-track span{
+    font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--muted);white-space:nowrap;display:inline-flex;align-items:center;gap:2.6rem;
+  }
+  .marquee-track span svg{color:var(--accent)}
+  @keyframes slide{ from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+  /* ============ SECTION ============ */
+  .section{padding:4.5rem 0}
+  .sec-head{margin-bottom:2.2rem}
+  .sec-head h2{
+    font-size:clamp(1.7rem,3.4vw,2.4rem);
+    letter-spacing:-.035em;line-height:1.1;font-weight:700;
+  }
+  .sec-head p{color:var(--muted);margin-top:.55rem;max-width:580px;font-size:.95rem}
+
+  /* ============ TOOLBAR (CARI + FILTER) ============ */
+  .toolbar{
+    display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;
+    justify-content:space-between;margin-bottom:1.7rem;
+  }
+  .search{position:relative;flex:1 1 250px;max-width:330px}
+  .search svg{position:absolute;left:1.05rem;top:50%;transform:translateY(-50%);color:var(--muted)}
+  .search input{
+    width:100%;padding:.78rem 1.1rem .78rem 2.7rem;
+    border-radius:999px;border:1px solid var(--line);background:var(--card);
+    font-family:inherit;font-size:.88rem;color:var(--ink);outline:none;
+    transition:border-color .2s, box-shadow .2s;
+  }
+  .search input::placeholder{color:#a49b8d}
+  .search input:focus{border-color:var(--ink);box-shadow:0 0 0 4px rgba(20,18,16,.06)}
+
+  .chips{display:flex;gap:.45rem;flex-wrap:wrap}
+  .chip{
+    padding:.52rem 1rem;border-radius:999px;cursor:pointer;
+    font-family:inherit;font-size:.8rem;font-weight:600;
+    background:transparent;color:var(--muted);
+    border:1px solid var(--line);
+    transition:.2s;
+  }
+  .chip:hover{color:var(--ink);border-color:#cfc4b2}
+  .chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+  /* ============ GRID APLIKASI ============ */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.1rem}
+
+  .app{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;display:flex;flex-direction:column;gap:.9rem;
+    transition:transform .25s cubic-bezier(.2,.7,.3,1), box-shadow .25s, border-color .25s;
+  }
+  .app:hover{
+    transform:translateY(-4px);
+    box-shadow:0 26px 44px -28px rgba(20,18,16,.38);
+    border-color:#d5cab7;
+  }
+  .app-top{display:flex;align-items:center;gap:.9rem}
+  .app-ico{
+    width:50px;height:50px;flex:0 0 auto;border-radius:14px;
+    display:grid;place-items:center;color:var(--ink);overflow:hidden;
+  }
+  .app-ico img{width:100%;height:100%;object-fit:cover}
+  .app-name{font-weight:700;font-size:.98rem;letter-spacing:-.015em;line-height:1.25}
+  .app-cat{
+    font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted);margin-top:.15rem;
+  }
+  .app-desc{font-size:.86rem;color:var(--muted);line-height:1.6;flex:1}
+  .app-meta{display:flex;gap:.4rem;flex-wrap:wrap}
+  .tag{
+    font-size:.69rem;font-weight:600;padding:.22rem .55rem;border-radius:6px;
+    background:var(--paper-2);border:1px solid var(--line);color:var(--ink-soft);
+  }
+  .app-dl{
+    display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+    padding:.75rem 1rem;border-radius:12px;
+    background:var(--ink);color:var(--paper);
+    font-weight:600;font-size:.84rem;
+    transition:background .2s, transform .2s;
+  }
+  .app-dl:hover{background:var(--accent);transform:translateY(-1px)}
+
+  .empty{
+    grid-column:1/-1;text-align:center;padding:3.5rem 1rem;
+    border:1px dashed #d5cab7;border-radius:var(--radius);color:var(--muted);
+  }
+  .empty b{display:block;color:var(--ink);font-size:1.02rem;margin-bottom:.3rem}
+
+  /* ============ REQUEST & DONASI ============ */
+  .support-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+
+  .panel{border-radius:26px;padding:2.2rem;border:1px solid var(--line)}
+  .panel.light{background:var(--card)}
+  .panel.dark{background:var(--panel-dark);color:#f7f3ec;border-color:var(--panel-dark)}
+  .panel-ico{
+    width:52px;height:52px;border-radius:15px;display:grid;place-items:center;
+    margin-bottom:1.2rem;background:var(--paper-2);color:var(--ink);
+  }
+  .panel.dark .panel-ico{background:rgba(255,255,255,.09);color:#f7f3ec}
+  .panel h3{font-size:1.3rem;letter-spacing:-.025em;line-height:1.25;margin-bottom:.6rem;font-weight:700}
+  .panel p{font-size:.9rem;color:var(--muted);margin-bottom:1.6rem;max-width:420px}
+  .panel.dark p{color:#a8a094}
+
+  /* ============ TENTANG & FAQ ============ */
+  .about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:1.5rem;align-items:start}
+  @media(max-width:860px){ .about-grid{grid-template-columns:1fr} }
+
+  .about-card{
+    background:var(--card);border:1px solid var(--line);border-radius:26px;padding:2rem;
+  }
+  .about-card h3{font-size:1.22rem;font-weight:700;letter-spacing:-.02em;margin-bottom:.75rem}
+  .about-card p{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+  .about-points{display:flex;flex-direction:column;gap:.75rem;margin-top:1.2rem}
+  .about-point{
+    display:flex;align-items:flex-start;gap:.75rem;
+    padding:.85rem;border-radius:16px;background:var(--paper);border:1px solid var(--line);
+  }
+  .about-point-ico{
+    width:36px;height:36px;border-radius:10px;background:var(--card);border:1px solid var(--line);
+    display:grid;place-items:center;flex:0 0 auto;color:var(--accent);
+  }
+  .about-point b{display:block;font-size:.86rem;color:var(--ink)}
+  .about-point span{font-size:.8rem;color:var(--muted)}
+
+  .faq-list{display:flex;flex-direction:column;gap:.75rem}
+  .faq-item{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    transition:border-color .2s;
+  }
+  .faq-item.open{border-color:var(--ink)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1.15rem 1.3rem;
+    font-family:inherit;font-size:.93rem;font-weight:700;color:var(--ink);
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;
+  }
+  .faq-q svg{flex:0 0 auto;transition:transform .25s ease;color:var(--muted)}
+  .faq-item.open .faq-q svg{transform:rotate(180deg);color:var(--accent)}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease, padding .3s ease;
+    padding:0 1.3rem;font-size:.87rem;color:var(--muted);line-height:1.65;
+  }
+  .faq-item.open .faq-a{max-height:240px;padding:0 1.3rem 1.2rem}
+
+  /* ============ MODAL AKUN ============ */
+  .modal-backdrop{
+    position:fixed;inset:0;z-index:100;
+    background:rgba(20,18,16,.65);
+    backdrop-filter:blur(6px);
+    display:none;align-items:flex-end;justify-content:center;
+    padding:1rem;
+  }
+  @media(min-width:640px){ .modal-backdrop{align-items:center} }
+  .modal-backdrop.open{display:flex}
+
+  .modal-box{
+    width:min(740px,100%);max-height:90vh;overflow-y:auto;
+    background:var(--paper);border:1px solid var(--line);
+    border-radius:26px;padding:1.5rem;
+    box-shadow:0 30px 60px -20px rgba(0,0,0,.5);
+  }
+  .modal-head{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    padding-bottom:1rem;border-bottom:1px solid var(--line);margin-bottom:1.2rem;
+  }
+  .modal-head h3{font-size:1.15rem;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:.55rem}
+  .close-btn{
+    width:36px;height:36px;border-radius:50%;border:1px solid var(--line);
+    background:var(--card);cursor:pointer;display:grid;place-items:center;color:var(--ink);
+  }
+
+  .tabs{display:flex;gap:.4rem;margin-bottom:1.2rem;background:var(--paper-2);padding:.3rem;border-radius:999px;overflow-x:auto}
+  .tab-btn{
+    flex:1;padding:.55rem .8rem;border-radius:999px;border:none;
+    font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;
+    background:transparent;color:var(--muted);transition:.2s;white-space:nowrap;
+  }
+  .tab-btn.active{background:var(--ink);color:var(--paper)}
+
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+  @media(max-width:540px){ .form-grid{grid-template-columns:1fr} }
+  .field{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.8rem}
+  .field label{font-size:.73rem;font-weight:700;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em}
+  .field input, .field select, .field textarea{
+    width:100%;padding:.72rem .9rem;border-radius:12px;
+    border:1px solid var(--line);background:var(--card);
+    font-family:inherit;font-size:.88rem;color:var(--ink);outline:none;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{border-color:var(--ink)}
+  .field textarea{min-height:74px;resize:vertical}
+
+  .brand-ico{display:inline-grid;place-items:center;border-radius:12px;color:#fff;flex:0 0 auto}
+  .comm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+  .comm{display:flex;align-items:center;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.2rem;transition:transform .2s,border-color .2s}
+  .comm:hover{transform:translateY(-3px);border-color:var(--ink)}
+  .comm b{display:block;font-size:1rem}
+  .comm span.sub{font-size:.8rem;color:var(--muted)}
+  .comm .go{margin-left:auto;color:var(--muted)}
+  .btn .brand-ico{width:22px;height:22px;border-radius:7px}
+  .panel.accent{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .panel.accent .panel-ico{background:rgba(255,255,255,.18);color:#fff}
+  .panel.accent p{color:rgba(255,255,255,.86)}
+  .btn-white{background:var(--card);color:#141210}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;margin-top:1.4rem}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.1rem}
+  .step b{display:block;font-size:.92rem;margin-bottom:.25rem}
+  .step span{font-size:.8rem;color:var(--muted)}
+  .step .about-point-ico{margin-bottom:.6rem}
+  .toast{
+    position:fixed;bottom:1.2rem;left:50%;transform:translateX(-50%) translateY(80px);
+    background:var(--ink);color:var(--paper);padding:.75rem 1.2rem;border-radius:999px;
+    font-size:.84rem;font-weight:600;z-index:200;opacity:0;
+    transition:transform .25s ease, opacity .25s ease;pointer-events:none;
+    box-shadow:0 14px 30px -10px rgba(0,0,0,.45);
+  }
+  .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+  /* ============ FOOTER ============ */
+  footer{border-top:1px solid var(--line);padding:2.4rem 0}
+  .foot-in{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+    font-size:.84rem;color:var(--muted);
+  }
+  .foot-links{display:flex;gap:1.4rem;flex-wrap:wrap}
+  .foot-links a:hover{color:var(--accent)}
+
+  /* ============ ANIMASI MUNCUL ============ */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    .marquee-track{animation:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<div class="ann" id="annBar" role="status">
+  <span id="annText"></span>
+  <a id="annLink" href="#" target="_blank" rel="noopener" style="display:none">Lihat</a>
+  <button type="button" id="annClose" aria-label="Tutup pengumuman"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#" class="brand">
+      <span class="brand-mark">B</span>
+      <span>Bahasan Teknologi <em>Seru</em></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#aplikasi">Aplikasi</a>
+      <a href="#komunitas">Komunitas</a>
+      <a href="#dukungan">Request</a>
+      <a href="#tentang">Tentang &amp; FAQ</a>
+      <button type="button" id="themeBtn" class="iconbtn" aria-label="Ganti tema terang atau gelap">
+        <svg class="theme-ico-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="theme-ico-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button type="button" id="accountBtn" class="btn btn-line btn-sm">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span id="accountBtnText">Masuk / Daftar</span>
+      </button>
+      <a href="#" data-link="channel" class="btn btn-ink btn-sm hide-xs" target="_blank" rel="noopener">
+        Saluran
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">Konten baru tiap minggu</div>
+        <h1>Semua bahasan teknologi <em>ada di satu tempat.</em></h1>
+        <p>
+          Download aplikasi yang kami ulas, request topik yang kamu mau, dan gabung ke
+          saluran biar nggak ketinggalan update. Tanpa ribet, tanpa iklan.
+        </p>
+
+        <div class="hero-cta" id="heroCtaContainer">
+          <a href="#" data-link="channel" class="btn btn-ink" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Gabung ke Saluran
+          </a>
+          <a href="#" data-link="donate" class="btn btn-accent" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l7.8-7.8 1.1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            Link Donasi
+          </a>
+          <a href="#" data-link="tiktok" class="btn btn-line" target="_blank" rel="noopener"><span class="brand-ico" style="width:22px;height:22px;background:#000000"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span> TikTok</a>
+          <a href="#" data-link="telegram" class="btn btn-line" target="_blank" rel="noopener"><span class="brand-ico" style="width:22px;height:22px;background:#26A5E4"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span> Telegram</a>
+          <div id="customButtonsMount" style="display:contents"></div>
+        </div>
+
+        <div class="stats">
+          <div><b id="statApps">0</b><span>Aplikasi tersedia</span></div>
+          <div><b id="statCat">0</b><span>Kategori</span></div>
+          <div><b id="statVisitors">0</b><span>Total pengunjung</span></div>
+          <div><b id="statMembers">0</b><span>Member terdaftar</span></div>
+        </div>
+      </div>
+
+      <div class="deck" id="deck" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee"></div>
+  </div>
+
+  <!-- ================= APLIKASI ================= -->
+  <section class="section" id="aplikasi">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Download Center</div>
+        <h2>Aplikasi yang kami bahas</h2>
+        <p>Semua file diambil dari sumber resmi dan terverifikasi. Gunakan dengan bijak ya.</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="q" type="text" placeholder="Cari aplikasi...">
+        </div>
+        <div class="chips" id="chips"></div>
+      </div>
+
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= KOMUNITAS ================= -->
+  <section class="section" id="komunitas">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Gabung komunitas</h2>
+        <p>Ikuti videonya di TikTok, dapat kabar dan solusi di saluran WhatsApp, atau ngobrol langsung di grup Telegram.</p>
+      </div>
+      <div class="comm-grid">
+        <a href="#" data-link="tiktok" class="comm reveal" target="_blank" rel="noopener"><span class="brand-ico" style="width:52px;height:52px;background:#000000"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><div><b>TikTok</b><span class="sub">Bahasan Teknologi Seru</span></div><svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#" data-link="channel" class="comm reveal" target="_blank" rel="noopener"><span class="brand-ico" style="width:52px;height:52px;background:#25D366"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><div><b>Saluran WhatsApp</b><span class="sub">Info aplikasi baru & solusi masalah</span></div><svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        <a href="#" data-link="telegram" class="comm reveal" target="_blank" rel="noopener"><span class="brand-ico" style="width:52px;height:52px;background:#26A5E4"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span><div><b>Grup Telegram</b><span class="sub">Ngobrol bareng komunitas</span></div><svg class="go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REQUEST & DONASI ================= -->
+  <section class="section" id="dukungan">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Interaksi</div>
+        <h2>Request topik &amp; dukungan</h2>
+        <p>Mau dibahas apa selanjutnya? Atau mau traktir kami kopi?</p>
+      </div>
+
+      <div class="support-grid">
+        <div class="panel light reveal">
+          <div class="panel-ico">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+          </div>
+          <h3>Request topik bahasan</h3>
+          <p>Punya ide aplikasi, tips, atau masalah teknologi yang pengen dibahas? Tulis di kolom pesan halaman donasi (donasi boleh nominal terkecil). Yang paling banyak diminta, kita bahas duluan.</p>
+          <a href="#" data-link="request" class="btn btn-ink" target="_blank" rel="noopener">
+            Kirim Request Topik
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="panel accent reveal">
+          <div class="panel-ico">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </div>
+          <h3>Gabung saluran</h3>
+          <p>Update aplikasi terbaru, info topik berikutnya, dan solusi masalah aplikasi atau teknologi digital dibagikan lewat saluran WhatsApp.</p>
+          <a href="#" data-link="channel" class="btn btn-white" target="_blank" rel="noopener">
+            Gabung ke Saluran
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="panel dark reveal">
+          <div class="panel-ico">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+          </div>
+          <h3>Dukung kami</h3>
+          <p>Donasi kamu dipakai buat biaya server, domain, dan bikin konten lebih sering. Sekecil apa pun sangat berarti buat kami.</p>
+          <a href="#" data-link="donate" class="btn btn-accent" target="_blank" rel="noopener">
+            Donasi Sekarang
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TENTANG, PENJELASAN UMUM & FAQ ================= -->
+  <section class="section" id="tentang">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Informasi &amp; Bantuan</div>
+        <h2>Tentang kami &amp; FAQ</h2>
+        <p>Kenalan dengan Bahasan Teknologi Seru dan temukan jawaban pertanyaan yang paling sering ditanyakan.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="about-point-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+          <b>Cari aplikasi</b><span>Pilih aplikasi yang dibahas di video, pakai kolom cari atau kategori.</span>
+        </div>
+        <div class="step reveal">
+          <div class="about-point-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg></div>
+          <b>Download</b><span>Tekan tombol Download, lalu pasang file APK lewat File Manager.</span>
+        </div>
+        <div class="step reveal">
+          <div class="about-point-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg></div>
+          <b>Request topik</b><span>Mau aplikasi lain dibahas? Kirim lewat halaman donasi atau tanya di saluran.</span>
+        </div>
+        <div class="step reveal">
+          <div class="about-point-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></div>
+          <b>Gabung saluran</b><span>Dapat kabar aplikasi baru dan solusi masalah teknologi lebih dulu.</span>
+        </div>
+      </div>
+
+      <div class="about-grid" style="margin-top:1.4rem">
+        <div class="about-card reveal">
+          <h3>Tentang Bahasan Teknologi Seru</h3>
+          <p>
+            <strong>Bahasan Teknologi Seru</strong> dibuat oleh <strong>Waa</strong>. Kami membahas teknologi digital dengan bahasa yang gampang dimengerti, dari aplikasi Android, tips HP, sampai keamanan digital.
+          </p>
+          <p>
+            Video penjelasannya dibuat 100% pakai kode, dan website ini jadi pusatnya: semua aplikasi yang dibahas ada di sini, topik berikutnya ditentukan dari request kamu, dan kabar terbaru dibagikan lewat saluran.
+          </p>
+
+          <div class="about-points">
+            <div class="about-point">
+              <div class="about-point-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+              <div><b>Aplikasi yang dibahas</b><span>Download aplikasi dari video TikTok kami tanpa mencari ke mana-mana.</span></div>
+            </div>
+            <div class="about-point">
+              <div class="about-point-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg></div>
+              <div><b>Topik dari kamu</b><span>Request lewat halaman donasi, yang paling banyak diminta dibahas duluan.</span></div>
+            </div>
+            <div class="about-point">
+              <div class="about-point-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></div>
+              <div><b>Solusi lewat saluran</b><span>Masalah aplikasi dan teknologi digital dijawab dan dibagikan di saluran WhatsApp.</span></div>
+            </div>
+            <div class="about-point">
+              <div class="about-point-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+              <div><b>Dibuat pakai kode</b><span>Animasi video dan website ini ditulis dengan kode, bukan template.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <div class="faq-item open">
+            <button type="button" class="faq-q"><span>Apa itu Bahasan Teknologi Seru?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Akun TikTok yang membahas teknologi digital dengan bahasa santai: aplikasi Android, tips HP, AI, media sosial sampai keamanan digital. Website ini adalah pusatnya, tempat kamu download aplikasi yang dibahas, request topik, dan gabung saluran.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>Apakah aplikasi di sini sama dengan yang dibahas di video?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Ya. Setiap aplikasi yang kami bahas di video dikumpulkan di halaman Aplikasi, lengkap dengan versi dan ukuran file. Kalau belum ada, tunggu sebentar atau ingatkan lewat request.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>Bagaimana cara memasang file APK?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Buka file .apk lewat File Manager di Android. Jika muncul peringatan, aktifkan <em>Izinkan dari sumber ini</em> lalu lanjutkan pemasangan. Matikan lagi izin itu setelah selesai supaya HP tetap aman.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>Bagaimana cara request topik atau bertanya soal masalah aplikasi?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Tekan <strong>Kirim Request Topik</strong> lalu tulis topik atau masalahmu di kolom pesan pada halaman donasi. Topik yang paling banyak diminta kami bahas lebih dulu di video.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>Apa itu Saluran dan kenapa sebaiknya gabung?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Saluran adalah siaran WhatsApp dari kami. Isinya info aplikasi baru, jadwal topik berikutnya, dan solusi untuk masalah aplikasi atau teknologi digital yang sering ditanyakan. Saluran bersifat satu arah, jadi untuk bertanya gunakan request.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>Apakah donasi wajib?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Tidak wajib. Semua download tetap gratis. Donasi dipakai untuk biaya server, domain, dan membuat konten lebih sering. Mengikuti akun TikTok dan membagikan video ke temanmu juga sangat membantu.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>Apakah file di sini aman dan bebas virus?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Kami menautkan ke rilis resmi pengembang atau file yang sudah kami coba. Meski begitu, pasang aplikasi dengan bijak, utamakan sumber resmi bila tersedia, dan laporkan kalau ada tautan yang mencurigakan lewat request atau saluran.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>Link download error atau versinya sudah lama, bagaimana?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Laporkan lewat <strong>Kirim Request Topik</strong> atau Saluran. Kami akan memperbarui tautan dan versinya.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span>Untuk apa fitur Masuk / Daftar?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="faq-a">Untuk mengenali anggota komunitas, bisa lewat email atau akun Google. Password tidak disimpan oleh website ini.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot-in">
+    <div>© <span id="year"></span> Bahasan Teknologi Seru. Dibuat oleh Waa.</div>
+    <div class="foot-links">
+      <a href="#tentang">Tentang &amp; FAQ</a>
+      <a href="#" data-link="channel" target="_blank" rel="noopener">Saluran</a>
+      <a href="#" data-link="tiktok" target="_blank" rel="noopener">TikTok</a>
+      <a href="#" data-link="telegram" target="_blank" rel="noopener">Telegram</a>
+      <a href="#" data-link="donate" target="_blank" rel="noopener">Donasi</a>
+      <a href="#" data-link="request" target="_blank" rel="noopener">Request</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MODAL AKUN ================= -->
+<div class="modal-backdrop" id="authModal" aria-hidden="true">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span id="modalTitle">Akun Pengguna</span>
+        
+      </h3>
+      <button type="button" class="close-btn" id="closeModal" aria-label="Tutup">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- VIEW 1: BELUM LOGIN (MASUK & DAFTAR) -->
+    <div id="guestAuthView">
+      <div class="tabs">
+        <button type="button" class="tab-btn active" data-auth-mode="login">Masuk</button>
+        <button type="button" class="tab-btn" data-auth-mode="register">Daftar Baru</button>
+      </div>
+
+      <form id="authForm">
+        <div class="field" id="nameFieldWrap" style="display:none">
+          <label for="authName">Nama Panggilan</label>
+          <input type="text" id="authName" placeholder="Masukkan nama kamu...">
+        </div>
+        <div class="field">
+          <label for="authEmail">Email</label>
+          <input type="email" id="authEmail" placeholder="nama@email.com" required>
+        </div>
+        <div class="field">
+          <label for="authPass">Password</label>
+          <input type="password" id="authPass" placeholder="Minimal 6 karakter" minlength="6" required>
+        </div>
+        <button type="submit" class="btn btn-ink btn-block" id="authSubmitBtn">Masuk ke Akun</button>
+      </form>
+      <div style="display:flex;align-items:center;gap:.7rem;margin:1rem 0;color:var(--muted);font-size:.76rem"><span style="flex:1;height:1px;background:var(--line)"></span>atau<span style="flex:1;height:1px;background:var(--line)"></span></div>
+      <button type="button" class="btn btn-line btn-block" id="googleBtn">
+        <svg width="18" height="18" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 0 1 0-9.4l-7.9-6.1a24 24 0 0 0 0 21.6l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+        Lanjut dengan Google
+      </button>
+    </div>
+
+    <!-- VIEW 2: SUDAH LOGIN -->
+    <div id="userProfileView" style="display:none">
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.2rem;margin-bottom:1rem">
+        <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700">Status Akun: Pengunjung Terdaftar</div>
+        <div style="font-size:1.05rem;font-weight:700;margin-top:.25rem" id="userEmailDisplay">-</div>
+        <p style="font-size:.84rem;color:var(--muted);margin-top:.5rem">
+          Kamu sudah masuk sebagai anggota komunitas.
+        </p>
+      </div>
+
+      <button type="button" class="btn btn-line btn-block" id="userLogoutBtn">Keluar (Logout)</button>
+    </div>
+
+    <div id="extraSlot" style="display:none"></div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="appModal" aria-hidden="true">
+  <div class="modal-box" style="width:min(520px,100%)">
+    <div class="modal-head">
+      <h3>Detail aplikasi</h3>
+      <button type="button" class="close-btn" id="closeApp" aria-label="Tutup">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="appDetail"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics.js";
+import {
+  getAuth, onAuthStateChanged, signInWithEmailAndPassword,
+  createUserWithEmailAndPassword, updateProfile, signOut, GoogleAuthProvider, signInWithPopup
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {
+  getFirestore, collection, doc, getDoc, getDocs, onSnapshot,
+  addDoc, updateDoc, deleteDoc, setDoc, increment, serverTimestamp, getCountFromServer, writeBatch
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+/* =========================================================
+   1) KONFIGURASI FIREBASE (bisnis-portofolioku)
+   ========================================================= */
+const firebaseConfig = {
+  apiKey: "AIzaSyAJFzhiJg0Y1DfH_gRo98yqTtEfYaqwcUE",
+  authDomain: "bisnis-portofolioku.firebaseapp.com",
+  databaseURL: "https://bisnis-portofolioku-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "bisnis-portofolioku",
+  storageBucket: "bisnis-portofolioku.firebasestorage.app",
+  messagingSenderId: "1029563186618",
+  appId: "1:1029563186618:web:c291d7683bf6d28931f183",
+  measurementId: "G-E9045VK63M"
+};
+
+const app = initializeApp(firebaseConfig);
+try { getAnalytics(app); } catch(_) {}
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+/* =========================================================
+   2) IKON VECTOR SVG PER KATEGORI (TANPA EMOJI)
+   ========================================================= */
+const CATEGORY_ICONS = {
+  "Multimedia": `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>`,
+  "Developer": `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>`,
+  "Browser": `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
+  "Utility": `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>`,
+  "Keamanan": `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`,
+  "Produktivitas": `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>`,
+  "Default": `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" x2="12" y1="22.08" y2="12"/></svg>`
+};
+
+const TINT = {
+  "Multimedia":"#ffe3d3",
+  "Developer":"#e0e7ff",
+  "Browser":"#dbeafe",
+  "Utility":"#dcfce7",
+  "Keamanan":"#fef3c7",
+  "Produktivitas":"#f3e8ff"
+};
+const tintOf = c => TINT[c] || "#efe9df";
+
+/* =========================================================
+   3) DATA DEFAULT & STATE
+   ========================================================= */
+let CONFIG = {
+  channel : "",
+  tiktok  : "https://www.tiktok.com/@o51w_?_r=1&_t=ZS-9C0VoJwf4GW",
+  telegram: "https://t.me/bahasan51",
+  donate  : "https://www.support-o51w.web.id/",
+  request : "https://www.support-o51w.web.id/"
+};
+
+const DEFAULT_APPS = [];
+
+/* Cache lokal: data langsung tampil saat halaman di-refresh, lalu disegarkan dari Firebase */
+const CACHE_KEY = "bts_cache_v1";
+function loadCache(){ try{ return JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; }catch(_){ return {}; } }
+function saveCache(patch){ try{ localStorage.setItem(CACHE_KEY, JSON.stringify({ ...loadCache(), ...patch })); }catch(_){} }
+const CACHE = loadCache();
+if(CACHE.config) CONFIG = { ...CONFIG, ...CACHE.config };
+
+let ALL_APPS = Array.isArray(CACHE.apps) ? CACHE.apps : [...DEFAULT_APPS];
+let APPS = ALL_APPS.filter(a => a && a.name && a.link);
+let CUSTOM_BUTTONS = Array.isArray(CACHE.buttons) ? CACHE.buttons : [];
+let currentUser = null;
+let extraLoaded = null;
+let DOWNLOADS = CACHE.downloads || {};
+const BRAND = { wa: `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>`, tg: `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>` };
+let ANN = CACHE.ann || {};
+const dlCount = id => DOWNLOADS[id] || 0;
+const ICO = {
+  share: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>`,
+  flag: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg>`,
+  copy: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`
+};
+
+const $ = s => document.querySelector(s);
+const hostOf = u => { try{ const h = new URL(u).hostname.replace(/^www\./, ""); return /firebasestorage|storage\.googleapis/.test(h) || /\/releases\/download\//.test(u) ? "website ini" : h; }catch(_){ return "-"; } };
+const safeUrl = u => /^https?:\/\//i.test(String(u || "")) ? String(u) : "#";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, m => (
+  { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[m]
+));
+
+function showToast(msg){
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(t._timer);
+  t._timer = setTimeout(()=> t.classList.remove("show"), 2800);
+}
+
+function renderAppIconHtml(appItem){
+  if(/^(https:\/\/|data:image\/)/i.test(appItem.iconUrl || "")){
+    return `<img src="${esc(appItem.iconUrl)}" alt="${esc(appItem.name)}" loading="lazy">`;
+  }
+  return CATEGORY_ICONS[appItem.category] || CATEGORY_ICONS.Default;
+}
+
+/* =========================================================
+   4) RENDER UI UTAMA
+   ========================================================= */
+let activeCat = "Semua";
+
+function applyLinks(){
+  document.querySelectorAll("[data-link]").forEach(el=>{
+    const u = CONFIG[el.dataset.link];
+    el.href = /^https?:\/\//i.test(u || "") ? u : "#";
+  });
+}
+
+document.addEventListener("click", e=>{
+  const a = e.target.closest("a[data-link]");
+  if(a && a.getAttribute("href") === "#"){
+    e.preventDefault();
+    showToast("Link ini belum tersedia");
+  }
+});
+
+function renderCustomButtons(){
+  const mount = $("#customButtonsMount");
+  mount.innerHTML = CUSTOM_BUTTONS.map(b => `
+    <a href="${esc(safeUrl(b.url))}" class="btn ${esc(["btn-line","btn-ink","btn-accent"].includes(b.style) ? b.style : "btn-line")}" target="_blank" rel="noopener">
+      ${esc(b.label)}
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+    </a>
+  `).join("");
+}
+
+function renderChips(){
+  const cats = ["Semua", ...new Set(APPS.map(a=>a.category).filter(Boolean))];
+  if(!cats.includes(activeCat)) activeCat = "Semua";
+
+  const chipsEl = $("#chips");
+  chipsEl.innerHTML = cats.map(c =>
+    `<button class="chip${c===activeCat?" active":""}" data-cat="${esc(c)}">${esc(c)}</button>`
+  ).join("");
+
+  chipsEl.querySelectorAll(".chip").forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      activeCat = btn.dataset.cat;
+      renderChips();
+      renderApps();
+    });
+  });
+}
+
+function renderApps(){
+  const q = $("#q").value.trim().toLowerCase();
+  const grid = $("#grid");
+
+  const list = APPS.filter(a=>{
+    const okCat = activeCat === "Semua" || a.category === activeCat;
+    const hay = `${a.name} ${a.category} ${a.desc}`.toLowerCase();
+    return okCat && (!q || hay.includes(q));
+  });
+
+  if(!list.length){
+    grid.innerHTML = APPS.length
+      ? `<div class="empty"><b>Tidak ada aplikasi ditemukan</b>Coba kata kunci lain atau pilih kategori "Semua".</div>`
+      : `<div class="empty"><b>Belum ada aplikasi</b>Aplikasi yang dibahas di video akan muncul di sini. Gabung saluran biar tahu kapan ditambahkan.</div>`;
+    return;
+  }
+
+  grid.innerHTML = list.map(a=>`
+    <article class="app reveal">
+      <div class="app-top">
+        <div class="app-ico" data-act="detail" data-id="${esc(a.id)}" style="background:${tintOf(a.category)}">${renderAppIconHtml(a)}</div>
+        <div style="min-width:0">
+          <div class="app-name" data-act="detail" data-id="${esc(a.id)}">${esc(a.name)}</div>
+          <div class="app-cat">${esc(a.category || "Umum")}</div>
+        </div>
+      </div>
+      <p class="app-desc">${esc(a.desc)}</p>
+      <div class="app-meta">
+        ${a.version ? `<span class="tag">${esc(a.version)}</span>` : ""}
+        ${a.size ? `<span class="tag">${esc(a.size)}</span>` : ""}
+        ${dlCount(a.id) ? `<span class="tag">${dlCount(a.id).toLocaleString("id-ID")} unduhan</span>` : ""}
+      </div>
+      <div class="app-meta" style="margin-top:-.2rem"><span class="tag">Sumber: ${esc(hostOf(a.link))}</span></div>
+      <a class="app-dl" data-act="dl" data-id="${esc(a.id)}" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener">
+        ${/firebasestorage|firebasestorage\.app|\/releases\/download\//.test(a.link || "") ? "Download" : "Download (link resmi)"}
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+      </a>
+      <div class="app-actions">
+        <button type="button" class="iconbtn grow" data-act="detail" data-id="${esc(a.id)}">Detail</button>
+        <button type="button" class="iconbtn" data-act="share" data-id="${esc(a.id)}" aria-label="Bagikan ${esc(a.name)}">${ICO.share}</button>
+        <button type="button" class="iconbtn" data-act="report" data-id="${esc(a.id)}" aria-label="Laporkan link rusak ${esc(a.name)}">${ICO.flag}</button>
+      </div>
+    </article>
+  `).join("");
+
+  observeReveal();
+}
+
+function renderDeck(){
+  $("#deck").style.display = APPS.length ? "" : "none";
+  $("#deck").innerHTML = APPS.slice(0,3).map(a=>`
+    <div class="deck-card">
+      <div class="app-top">
+        <div class="app-ico" style="background:${tintOf(a.category)}">${renderAppIconHtml(a)}</div>
+        <div style="min-width:0">
+          <div class="app-name">${esc(a.name)}</div>
+          <div class="app-cat">${esc(a.category || "Umum")}</div>
+        </div>
+      </div>
+      <p class="app-desc">${esc(a.desc)}</p>
+    </div>
+  `).join("");
+}
+
+function renderMarquee(){
+  const starSvg = `<svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
+  const base = ["Download Aplikasi", "Request Topik", "Gabung Saluran", "Bahasan Teknologi Seru"];
+  const words = [...base, ...APPS.map(a => a.name)];
+  const one = words.map(w=>`<span>${esc(w)}${starSvg}</span>`).join("");
+  $("#marquee").innerHTML = one + one + one + one;
+}
+function renderStats(){
+  $("#statApps").textContent = APPS.length;
+  $("#statCat").textContent = new Set(APPS.map(a=>a.category).filter(Boolean)).size;
+}
+
+function renderAll(){
+  applyLinks();
+  renderCustomButtons();
+  renderDeck();
+  renderMarquee();
+  renderChips();
+  renderApps();
+  renderStats();
+  document.dispatchEvent(new CustomEvent("bts:data"));
+}
+
+/* =========================================================
+   5) VISITOR COUNTER REAL-TIME (FIRESTORE)
+   ========================================================= */
+const dayKey = d => d.toISOString().slice(0, 10);
+
+function renderVisitorStats(data){
+  $("#statVisitors").textContent = (data?.total || 0).toLocaleString("id-ID");
+}
+
+function deviceId(){
+  let id = null;
+  try{ id = localStorage.getItem("bts_device"); }catch(_){}
+  if(!id){
+    const a = new Uint8Array(16); crypto.getRandomValues(a);
+    id = Array.from(a, b => b.toString(16).padStart(2, "0")).join("");
+    try{ localStorage.setItem("bts_device", id); }catch(_){}
+  }
+  return id;
+}
+
+async function trackAndListenVisitors(){
+  const statsRef = doc(db, "analytics", "visitors");
+  onSnapshot(statsRef, snap => {
+    const d = snap.exists() ? snap.data() : null;
+    renderVisitorStats(d);
+    if(d) saveCache({ visitors: { total: d.total || 0, daily: d.daily || {} } });
+  }, ()=>{});
+  onSnapshot(doc(db, "analytics", "members"), snap => {
+    const n = snap.exists() ? (snap.data().total || 0) : 0;
+    $("#statMembers").textContent = n.toLocaleString("id-ID");
+    saveCache({ members: n });
+  }, ()=>{});
+
+  // 1 perangkat = 1 pengunjung, dihitung sekali (login atau tidak). Aturan Firestore menolak id perangkat yang sama dua kali.
+  let counted = false;
+  try{ counted = localStorage.getItem("bts_counted") === "1"; }catch(_){}
+  if(!counted){
+    try{
+      const batch = writeBatch(db);
+      batch.set(doc(db, "devices", deviceId()), { firstSeen: serverTimestamp() });
+      batch.set(statsRef, {
+        total: increment(1),
+        daily: { [dayKey(new Date())]: increment(1) },
+        lastVisitAt: serverTimestamp()
+      }, { merge: true });
+      await batch.commit();
+    }catch(e){
+      console.warn("Visitor counter skipped:", e.code);
+    }
+    try{ localStorage.setItem("bts_counted", "1"); }catch(_){}
+  }
+}
+
+async function ensureUserDoc(user, displayName){
+  try{
+    const uref = doc(db, "users", user.uid);
+    if((await getDoc(uref)).exists()) return;
+    const batch = writeBatch(db);
+    batch.set(uref, {
+      email: user.email,
+      displayName: displayName || user.displayName || user.email.split("@")[0],
+      createdAt: serverTimestamp()
+    });
+    batch.set(doc(db, "analytics", "members"), { total: increment(1) }, { merge: true });
+    await batch.commit();
+  }catch(e){ console.warn("Member counter skipped:", e.code); }
+}
+
+/* =========================================================
+   7) AUTHENTICATION (MASUK & DAFTAR)
+   ========================================================= */
+let authMode = "login";
+const modal = $("#authModal");
+
+function openModal(){
+  modal.classList.add("open");
+  modal.setAttribute("aria-hidden", "false");
+}
+function closeModal(){
+  modal.classList.remove("open");
+  modal.setAttribute("aria-hidden", "true");
+}
+
+$("#accountBtn").addEventListener("click", openModal);
+$("#closeModal").addEventListener("click", closeModal);
+modal.addEventListener("click", e => { if(e.target === modal) closeModal(); });
+
+// Toggle Masuk vs Daftar
+document.querySelectorAll("[data-auth-mode]").forEach(btn=>{
+  btn.addEventListener("click", ()=>{
+    document.querySelectorAll("[data-auth-mode]").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    authMode = btn.dataset.authMode;
+    $("#nameFieldWrap").style.display = authMode === "register" ? "flex" : "none";
+    $("#authSubmitBtn").textContent = authMode === "register" ? "Buat Akun Baru" : "Masuk ke Akun";
+  });
+});
+
+// Submit Form Masuk / Daftar
+$("#authForm").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const btn = $("#authSubmitBtn");
+  const email = $("#authEmail").value.trim();
+  const pass = $("#authPass").value;
+  const displayName = $("#authName").value.trim();
+
+  btn.disabled = true;
+  try{
+    if(authMode === "register"){
+      const cred = await createUserWithEmailAndPassword(auth, email, pass);
+      if(displayName) await updateProfile(cred.user, { displayName });
+      await ensureUserDoc(cred.user, displayName);
+      showToast("Pendaftaran berhasil! Selamat datang.");
+    } else {
+      await signInWithEmailAndPassword(auth, email, pass);
+      showToast("Berhasil masuk!");
+    }
+    $("#authForm").reset();
+  }catch(err){
+    showToast("Gagal: " + err.message);
+  }finally{
+    btn.disabled = false;
+  }
+});
+
+$("#googleBtn").addEventListener("click", async ()=>{
+  const btn = $("#googleBtn");
+  btn.disabled = true;
+  try{
+    const cred = await signInWithPopup(auth, new GoogleAuthProvider());
+    await ensureUserDoc(cred.user);
+    showToast("Berhasil masuk dengan Google");
+  }catch(err){
+    if(err.code !== "auth/popup-closed-by-user" && err.code !== "auth/cancelled-popup-request"){
+      showToast(err.code === "auth/unauthorized-domain" ? "Domain belum didaftarkan di Firebase (Authorized domains)" : "Gagal masuk Google: " + (err.code || err.message));
+    }
+  }finally{
+    btn.disabled = false;
+  }
+});
+
+async function loadExtra(user){
+  if(extraLoaded === user.uid || !user.emailVerified) return false;
+  try{
+    const r = await fetch("/api/session", { headers: { Authorization: "Bearer " + await user.getIdToken() }, cache: "no-store" });
+    if(!r.ok || !(r.headers.get("content-type") || "").includes("javascript")) return false;
+    const code = await r.text();
+    const url = URL.createObjectURL(new Blob([code], { type: "text/javascript" }));
+    const mod = await import(url);
+    URL.revokeObjectURL(url);
+    extraLoaded = user.uid;
+    window.__extraUnmount = mod.default({ app, db, user, $, esc, safeUrl, showToast, renderAppIconHtml,
+      getAnn: () => ANN, getApps: () => ALL_APPS, getButtons: () => CUSTOM_BUTTONS, getConfig: () => CONFIG, logout: doLogout });
+    return true;
+  }catch(e){ return false; }
+}
+
+async function doLogout(){
+  const had = !!extraLoaded;
+  await signOut(auth);
+  showToast("Berhasil keluar dari akun");
+  closeModal();
+  if(had) setTimeout(()=>location.reload(), 400);
+}
+
+async function syncAuthUI(user){
+  currentUser = user;
+  if(!user){
+    $("#accountBtnText").textContent = "Masuk / Daftar";
+    $("#modalTitle").textContent = "Akun Pengguna";
+    $("#guestAuthView").style.display = "block";
+    $("#userProfileView").style.display = "none";
+    $("#extraSlot").style.display = "none";
+    return;
+  }
+  const shortName = user.displayName || user.email.split("@")[0];
+  $("#accountBtnText").textContent = shortName;
+  $("#modalTitle").textContent = "Profil Akun";
+  $("#userEmailDisplay").textContent = user.email;
+  $("#guestAuthView").style.display = "none";
+  $("#userProfileView").style.display = "block";
+  await loadExtra(user);
+}
+
+onAuthStateChanged(auth, syncAuthUI);
+
+/* ---------- Pengumuman ---------- */
+const annHash = s => { let h = 0; for(const c of String(s)) h = (h * 31 + c.charCodeAt(0)) | 0; return String(h); };
+function renderAnn(){
+  const bar = $("#annBar");
+  let dismissed = false;
+  try{ dismissed = localStorage.getItem("bts_ann_x") === annHash(ANN.text || ""); }catch(_){}
+  if(ANN.active && ANN.text && !dismissed){
+    $("#annText").textContent = ANN.text;
+    const l = $("#annLink");
+    if(/^https?:\/\//i.test(ANN.url || "")){ l.href = ANN.url; l.style.display = ""; } else { l.style.display = "none"; }
+    bar.style.display = "flex";
+  }else{
+    bar.style.display = "none";
+  }
+}
+$("#annClose").addEventListener("click", ()=>{
+  try{ localStorage.setItem("bts_ann_x", annHash(ANN.text || "")); }catch(_){}
+  renderAnn();
+});
+
+/* ---------- Tema terang / gelap ---------- */
+$("#themeBtn").addEventListener("click", ()=>{
+  const n = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = n;
+  try{ localStorage.setItem("bts_theme", n); }catch(_){}
+});
+
+/* ---------- Detail, bagikan, unduhan, laporan ---------- */
+let openAppId = null;
+const shareUrl = id => `${location.origin}/app/${encodeURIComponent(id)}`;
+
+function openApp(id, keepOpen){
+  const a = APPS.find(x => x.id === id);
+  if(!a) return;
+  openAppId = id;
+  const url = shareUrl(id);
+  const text = encodeURIComponent(`${a.name}: ${a.desc || ""}`.slice(0, 160));
+  $("#appDetail").innerHTML = `
+    <div class="det-top">
+      <div class="app-ico" style="background:${tintOf(a.category)}">${renderAppIconHtml(a)}</div>
+      <div style="min-width:0">
+        <div class="app-name" style="cursor:default;font-size:1.2rem">${esc(a.name)}</div>
+        <div class="app-cat">${esc(a.category || "Umum")}</div>
+      </div>
+    </div>
+    <p class="app-desc" style="-webkit-line-clamp:unset;display:block">${esc(a.desc || "Belum ada deskripsi untuk aplikasi ini.")}</p>
+    ${a.detail ? `<div class="det-sub">Tentang aplikasi ini</div><div class="det-body">${esc(a.detail)}</div>` : ""}
+    <div class="app-meta" style="margin:.8rem 0">
+      ${a.version ? `<span class="tag">${esc(a.version)}</span>` : ""}
+      ${a.size ? `<span class="tag">${esc(a.size)}</span>` : ""}
+      ${dlCount(id) ? `<span class="tag">${dlCount(id).toLocaleString("id-ID")} unduhan</span>` : ""}
+      <span class="tag">Sumber: ${esc(hostOf(a.link))}</span>
+    </div>
+    <a class="app-dl" data-act="dl" data-id="${esc(id)}" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener">Download (link resmi)</a>
+    <div class="det-sub">Bagikan aplikasi ini</div>
+    <div class="det-share">
+      <a class="btn btn-line" target="_blank" rel="noopener" href="https://wa.me/?text=${text}%20${encodeURIComponent(url)}"><span class="brand-ico" style="background:#25D366">${BRAND.wa}</span>WhatsApp</a>
+      <a class="btn btn-line" target="_blank" rel="noopener" href="https://t.me/share/url?url=${encodeURIComponent(url)}&text=${text}"><span class="brand-ico" style="background:#26A5E4">${BRAND.tg}</span>Telegram</a>
+      <button type="button" class="btn btn-line" data-act="copy" data-id="${esc(id)}">${ICO.copy}Salin link</button>
+    </div>
+    <div class="det-sub">Link bermasalah?</div>
+    <div class="det-share"><button type="button" class="btn btn-line" data-act="report" data-id="${esc(id)}">${ICO.flag}Laporkan link rusak</button></div>`;
+  openAppModal();
+  if(!keepOpen){ try{ history.replaceState(null, "", "#app-" + id); }catch(_){} }
+}
+function openAppModal(){ $("#appModal").classList.add("open"); $("#appModal").setAttribute("aria-hidden", "false"); }
+function closeAppModal(){
+  $("#appModal").classList.remove("open"); $("#appModal").setAttribute("aria-hidden", "true");
+  openAppId = null;
+  if(location.hash.startsWith("#app-")){ try{ history.replaceState(null, "", location.pathname); }catch(_){} }
+}
+$("#closeApp").addEventListener("click", closeAppModal);
+$("#appModal").addEventListener("click", e => { if(e.target.id === "appModal") closeAppModal(); });
+
+function trackDownload(id){
+  try{
+    const k = "bts_dl_" + id;
+    if(localStorage.getItem(k)) return;
+    localStorage.setItem(k, "1");
+    setDoc(doc(db, "downloads", id), { count: increment(1) }, { merge: true }).catch(()=>{});
+  }catch(_){}
+}
+
+async function reportApp(id){
+  const a = APPS.find(x => x.id === id);
+  if(!a) return;
+  const k = "bts_rp_" + id;
+  try{ if(localStorage.getItem(k)) return showToast("Laporanmu sudah kami terima"); }catch(_){}
+  if(!confirm(`Laporkan link ${a.name} tidak bisa dibuka atau sudah usang?`)) return;
+  try{
+    await addDoc(collection(db, "reports"), { appId: id, appName: String(a.name).slice(0, 120), createdAt: serverTimestamp() });
+    try{ localStorage.setItem(k, "1"); }catch(_){}
+    showToast("Terima kasih, laporan terkirim");
+  }catch(e){
+    showToast("Laporan gagal dikirim, coba lagi nanti");
+  }
+}
+
+document.addEventListener("click", async e=>{
+  const el = e.target.closest("[data-act]");
+  if(!el) return;
+  const id = el.dataset.id, act = el.dataset.act;
+  if(act === "dl") return trackDownload(id);
+  if(act === "detail") return openApp(id);
+  if(act === "report") return reportApp(id);
+  if(act === "copy"){
+    try{ await navigator.clipboard.writeText(shareUrl(id)); showToast("Link disalin"); }
+    catch(_){ showToast(shareUrl(id)); }
+    return;
+  }
+  if(act === "share"){
+    const a = APPS.find(x => x.id === id);
+    if(a && navigator.share){
+      try{ await navigator.share({ title: a.name, text: a.desc || "", url: shareUrl(id) }); return; }catch(_){ return; }
+    }
+    openApp(id);
+  }
+});
+
+let hashHandled = false;
+function routeHash(){
+  const m = location.hash.match(/^#app-([A-Za-z0-9]+)$/);
+  if(m && APPS.some(a => a.id === m[1])) { openApp(m[1], true); return true; }
+  return false;
+}
+document.addEventListener("bts:data", ()=>{ if(!hashHandled && routeHash()) hashHandled = true; });
+window.addEventListener("hashchange", routeHash);
+
+$("#userLogoutBtn").addEventListener("click", doLogout);
+
+/* =========================================================
+   9) LISTENER REAL-TIME FIRESTORE & FAQ ACCORDION
+   ========================================================= */
+function startRealtimeListeners(){
+  onSnapshot(collection(db, "apps"), (snap)=>{
+    if(!snap.empty){
+      const items = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+      items.sort((a, b) => {
+        const ao = typeof a.order === "number", bo = typeof b.order === "number";
+        if(ao && bo && a.order !== b.order) return a.order - b.order;
+        return (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0);
+      });
+      ALL_APPS = items;
+    } else {
+      ALL_APPS = [...DEFAULT_APPS];
+    }
+    APPS = ALL_APPS.filter(a => a && a.name && a.link);
+    saveCache({ apps: ALL_APPS });
+    renderAll();
+  });
+
+  onSnapshot(doc(db, "settings", "links"), (docSnap)=>{
+    if(docSnap.exists()){
+      CONFIG = { ...CONFIG, ...docSnap.data() };
+      saveCache({ config: CONFIG });
+      applyLinks();
+    }
+  });
+
+  onSnapshot(collection(db, "downloads"), snap=>{
+    const m = {};
+    snap.forEach(d => { m[d.id] = d.data().count || 0; });
+    DOWNLOADS = m;
+    saveCache({ downloads: m });
+    renderApps();
+    if($("#appModal").classList.contains("open")) openApp(openAppId, true);
+  }, ()=>{});
+
+  onSnapshot(doc(db, "settings", "announcement"), snap=>{
+    ANN = snap.exists() ? snap.data() : {};
+    saveCache({ ann: { text: ANN.text || "", url: ANN.url || "", active: !!ANN.active } });
+    renderAnn();
+  }, ()=>{});
+
+  onSnapshot(collection(db, "customButtons"), (snap)=>{
+    const btns = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+    btns.sort((a, b) => (a.createdAt?.seconds || 0) - (b.createdAt?.seconds || 0));
+    CUSTOM_BUTTONS = btns;
+    saveCache({ buttons: btns });
+    renderCustomButtons();
+  });
+}
+
+document.querySelectorAll(".faq-q").forEach(btn=>{
+  btn.addEventListener("click", ()=>{
+    const item = btn.closest(".faq-item");
+    item.classList.toggle("open");
+  });
+});
+
+let io;
+function observeReveal(){
+  if(!io){
+    io = new IntersectionObserver(entries=>{
+      entries.forEach(en=>{
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold:.12, rootMargin:"0px 0px -40px 0px" });
+  }
+  document.querySelectorAll(".reveal:not(.in)").forEach(el=>io.observe(el));
+}
+
+renderAll();
+renderAnn();
+if(CACHE.visitors) renderVisitorStats(CACHE.visitors);
+if(CACHE.members != null) $("#statMembers").textContent = Number(CACHE.members).toLocaleString("id-ID");
+observeReveal();
+startRealtimeListeners();
+trackAndListenVisitors();
+$("#year").textContent = new Date().getFullYear();
+$("#q").addEventListener("input", renderApps);
+</script>
+</body>
+</html>

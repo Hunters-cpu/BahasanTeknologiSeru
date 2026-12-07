@@ -1,0 +1,87 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Email pemilik. Wajib terverifikasi (login lewat Google) supaya tidak bisa dipalsukan lewat daftar email biasa.
+    function ownerEmail() {
+      return request.auth.token.email == 'waao51w@gmail.com'
+          && request.auth.token.email_verified == true;
+    }
+    function signedIn() { return request.auth != null; }
+    function isAdmin() {
+      return signedIn() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.active == true;
+    }
+
+    // Admin: hanya boleh dibaca oleh pemiliknya sendiri. Dibuat sekali oleh email pemilik atau lewat Firebase Console.
+    match /admins/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow create: if signedIn() && request.auth.uid == uid && ownerEmail()
+                    && request.resource.data.active == true;
+      allow update, delete: if false;
+    }
+
+    // Konten publik: semua orang boleh baca, hanya admin yang boleh tambah/ubah/hapus
+    match /apps/{id}          { allow read: if true; allow write: if isAdmin(); }
+    match /customButtons/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /settings/{id}      { allow read: if true; allow write: if isAdmin(); }
+
+    // Akun pengguna: tiap orang hanya mengatur datanya sendiri, admin boleh membaca semuanya
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create: if signedIn() && request.auth.uid == uid
+                    && request.resource.data.keys().hasOnly(['email','displayName','createdAt']);
+      allow update, delete: if false;
+    }
+
+    // Laporan link rusak dari pengunjung: siapa saja boleh kirim, hanya admin yang membaca/menghapus
+    match /reports/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['appId','appName','createdAt'])
+                    && request.resource.data.appId is string && request.resource.data.appId.size() <= 64
+                    && request.resource.data.appName is string && request.resource.data.appName.size() <= 120;
+      allow read, delete: if isAdmin();
+      allow update: if false;
+    }
+
+    // Jumlah unduhan per aplikasi: publik boleh baca dan menambah 1
+    match /downloads/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['count']) && request.resource.data.count == 1;
+      allow update: if isAdmin() || (request.resource.data.keys().hasOnly(['count'])
+                    && request.resource.data.count == resource.data.count + 1);
+      allow delete: if isAdmin();
+    }
+
+    // Perangkat pengunjung: id hanya bisa dibuat sekali (tidak bisa dihitung dua kali)
+    match /devices/{id} {
+      allow create: if id.size() >= 16 && id.size() <= 64
+                    && request.resource.data.keys().hasOnly(['firstSeen']);
+      allow read: if isAdmin();
+      allow update, delete: if false;
+    }
+
+    // Penghitung member: naik 1 hanya bersamaan dengan pembuatan dokumen users milik sendiri
+    match /analytics/members {
+      allow read: if true;
+      allow create, update: if isAdmin() || (
+        signedIn() &&
+        existsAfter(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        !exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        request.resource.data.total == (resource == null ? 1 : resource.data.total + 1)
+      );
+      allow delete: if false;
+    }
+
+    // Penghitung pengunjung: semua orang boleh +1, tidak boleh mengubah angka sembarangan
+    match /analytics/visitors {
+      allow read: if true;
+      allow create: if request.resource.data.total == 1;
+      allow update: if isAdmin() || (
+        request.resource.data.total == resource.data.total + 1 &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['total','daily','lastVisitAt'])
+      );
+      allow delete: if false;
+    }
+  }
+}
