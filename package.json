@@ -1,0 +1,7 @@
+{
+  "name": "bahasan-teknologi-seru",
+  "private": true,
+  "dependencies": {
+    "@vercel/blob": "^1.1.0"
+  }
+}
