@@ -28,7 +28,9 @@ module.exports = async (req, res) => {
     const d = await r.json();
     if(d.fields?.active?.booleanValue !== true) return send(res, 404, { error: "tidak ditemukan" });
 
-    const GH_TOKEN = process.env.GH_TOKEN, GH_REPO = process.env.GH_REPO;
+    const GH_TOKEN = (process.env.GH_TOKEN || "").trim();
+    // Terima "user/repo" maupun URL penuh https://github.com/user/repo(.git)
+    const GH_REPO = (process.env.GH_REPO || "").trim().replace(/^https?:\/\/(www\.)?github\.com\//i, "").replace(/\.git$/i, "").replace(/\/+$/, "");
     if(!GH_TOKEN || !GH_REPO || !/^[\w.-]+\/[\w.-]+$/.test(GH_REPO))
       return send(res, 500, { error: "GH_TOKEN / GH_REPO belum diisi di Vercel (Settings > Environment Variables)" });
 
