@@ -133,8 +133,8 @@ const HTML = `<div style="margin-bottom:.8rem"><span class="admin-badge">Admin</
           </div>
 
           <div class="field">
-            <label for="fLink">Link Download Resmi (website resmi developer atau rilis resminya; terisi otomatis jika APK diunggah sendiri) *</label>
-            <input type="url" id="fLink" placeholder="https://..." required>
+            <label for="fLink">Link Download Resmi (website resmi developer atau rilis resminya; terisi otomatis jika APK diunggah sendiri)</label>
+            <input type="url" id="fLink" placeholder="https://... (kosongkan jika APK diunggah sendiri)">
           </div>
 
           <div class="field">
@@ -430,7 +430,6 @@ async function detectApkIcon(zip){
 
   selectedApkFile = file;
   $("#fSize").value = formatBytes(file.size);
-  $("#fLink").required = $("#onlyIcon").checked;
   $("#fIconDataUrl").value = "";
   $("#apkDropTitle").textContent = file.name;
   $("#apkDropSub").textContent = "Membaca isi APK untuk mencari ikon & info aplikasi...";
@@ -474,7 +473,6 @@ async function detectApkIcon(zip){
   $("#fIconDataUrl").value = "";
   selectedApkFile = null;
   $("#onlyIcon").checked = true;
-  $("#fLink").required = true;
   $("#upBar").style.display = "none";
   $("#apkDropTitle").textContent = "Pilih File APK untuk Upload & Deteksi Ikon Otomatis";
   $("#apkDropSub").textContent = "Ikon aplikasi & ukuran file otomatis terdeteksi tanpa perlu upload logo terpisah";
@@ -483,7 +481,6 @@ async function detectApkIcon(zip){
   $("#cancelEditBtn").style.display = "none";
 }
 $("#cancelEditBtn").addEventListener("click", resetAppForm);
-$("#onlyIcon").addEventListener("change", ()=>{ $("#fLink").required = $("#onlyIcon").checked || !selectedApkFile; });
 
 $("#appForm").addEventListener("submit", async (e)=>{
   e.preventDefault();
@@ -533,7 +530,7 @@ $("#appForm").addEventListener("submit", async (e)=>{
         throw new Error("Upload APK gagal: " + (err.message || err) + ". Kamu tetap bisa mencentang 'Pakai link resmi' lalu tempel link download manual.");
       }
     }
-    if(!downloadUrl) throw new Error("Isi link download atau pilih file APK");
+    if(!downloadUrl) throw new Error("Isi link download, atau pilih file APK lalu hilangkan centang \"Pakai link resmi\" agar diunggah");
 
     const payload = {
       name: $("#fName").value.trim(),
